@@ -1,0 +1,22 @@
+.button {
+    width: 250px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    border: none;
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.button::hover:not(:disabled) {
+    cursor: pointer;
+}
+
+.button:disabled {
+    cursor: not-allowed;
+    background-color: gray;
+}

@@ -1,0 +1,27 @@
+.block {
+width: 100px;
+height: 100px;
+background-color: aqua;
+display: flex;
+justify-content: center;
+align-items: center;
+position: relative;
+color: white;
+font-size: 40px;
+}
+
+.animated {
+animation: floatVertical 5s ease-in-out infinite;
+}
+
+@keyframes floatVertical {
+  0% {
+    transform: translateY(-50px);
+  }
+  50% {
+    transform: translateY(100px);
+  }
+  100% {
+    transform: translateY(-50px);
+  }
+}
